@@ -43,9 +43,9 @@
 
   <br/>
 
-  <!-- 123云盘下载按钮 -->
-  <a href="https://1825385503.share.123865.com/123pan/0EQWjv-MafMd?pwd=1379#">
-    <img src="https://img.shields.io/badge/📥%20网盘下载-123云盘-blue?style=for-the-badge" alt="123云盘下载">
+  <!-- 网盘下载按钮 -->
+  <a href="https://share.feijipan.com/s/69v3DEPR">
+    <img src="https://img.shields.io/badge/📥%20网盘下载-小飞机网盘-blue?style=for-the-badge" alt="小飞机网盘下载">
   </a>
 
 </div>
