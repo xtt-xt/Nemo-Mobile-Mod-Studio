@@ -51,7 +51,7 @@
 </div>
 
 <p style="text-align: center; margin-top: 10px;">
-  前往 <a href="https://github.com/xtt-xt/Nemo-Mobile-Mod-Studio/releases"><strong>Releases 页面</strong></a> 或通过 <strong>123云盘</strong>  下载已编译好的 APK 文件（提取码：1379）。
+  前往 <a href="https://github.com/xtt-xt/Nemo-Mobile-Mod-Studio/releases"><strong>Releases 页面</strong></a> 或通过 <strong>小飞机网盘</strong>  下载已编译好的 APK 文件（提取码：1379）。
   <strong>兼容设备：</strong>Android 6.0 (Marshmallow, API 23) 及以上系统，覆盖绝大多数 Android 手机和平板。
 </p>
 
